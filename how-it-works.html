@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+ <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html" class="active">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>How FocusFlow works</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › How it works</p>
+  </div>
+</div>
+
+<main class="container">
+
+  <!-- 4-step row -->
+  <section class="section">
+    <div class="grid-2">
+      <div class="card">
+        <span class="badge" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--sage-mist);color:var(--deep-sage);font-weight:700;margin-bottom:8px;">1</span>
+        <h3>Upload</h3>
+        <p class="muted">Add notes, slides or PDFs — the material your exam will cover.</p>
+      </div>
+      <div class="card">
+        <span class="badge" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--sage-mist);color:var(--deep-sage);font-weight:700;margin-bottom:8px;">2</span>
+        <h3>Plan</h3>
+        <p class="muted">Exam dates and weak topics set today's session, not a generic timetable.</p>
+      </div>
+      <div class="card">
+        <span class="badge" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--sage-mist);color:var(--deep-sage);font-weight:700;margin-bottom:8px;">3</span>
+        <h3>Focus</h3>
+        <p class="muted">Locked session, timer, tab log — accountability, not a phone locker.</p>
+      </div>
+      <div class="card">
+        <span class="badge" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--sage-mist);color:var(--deep-sage);font-weight:700;margin-bottom:8px;">4</span>
+        <h3>Recall</h3>
+        <p class="muted">Quiz results re-plan tomorrow — weak topics move to the first session.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flywheel + What it is / is not -->
+  <section class="section">
+    <div class="grid-2">
+      <div class="card text-center">
+        <h3>The study flywheel</h3>
+        <svg viewBox="0 0 300 260" width="100%" height="220" role="img" aria-label="Flywheel diagram: Plan, Focus, Recall in a loop">
+          <circle cx="150" cy="130" r="80" fill="none" stroke="#8FA98A" stroke-width="2" stroke-dasharray="6 6"/>
+          <polygon points="150,40 162,58 138,58" fill="#4A6B50"/>
+          <polygon points="242,130 224,142 224,118" fill="#4A6B50"/>
+          <polygon points="150,220 138,202 162,202" fill="#4A6B50"/>
+          <polygon points="58,130 76,118 76,142" fill="#4A6B50"/>
+          <circle cx="150" cy="50" r="26" fill="#FBF8EF" stroke="#8FA98A"/>
+          <text x="150" y="55" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#26352A">Plan</text>
+          <circle cx="230" cy="130" r="26" fill="#FBF8EF" stroke="#8FA98A"/>
+          <text x="230" y="135" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#26352A">Focus</text>
+          <circle cx="150" cy="210" r="26" fill="#FBF8EF" stroke="#8FA98A"/>
+          <text x="150" y="215" text-anchor="middle" font-family="Poppins, sans-serif" font-size="12" font-weight="600" fill="#26352A">Recall</text>
+          <text x="150" y="135" text-anchor="middle" font-family="Poppins, sans-serif" font-size="11" fill="#55645A">Loop</text>
+        </svg>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:16px;">
+          <h3>What FocusFlow is</h3>
+          <ul class="muted" style="padding-left:20px;">
+            <li>A planner that decides what to study today.</li>
+            <li>A focus session that logs tab switches honestly.</li>
+            <li>A study tool that turns your own notes into practice.</li>
+            <li>An AI tutor that cites the source it used.</li>
+          </ul>
+        </div>
+        <div class="card" style="border-color:var(--burgundy);">
+          <h3 style="color:var(--burgundy);">What it is not</h3>
+          <ul class="muted" style="padding-left:20px;">
+            <li>Not a phone locker — you stay in control.</li>
+            <li>Not a generic timetable that ignores your weak topics.</li>
+            <li>Not an AI that invents answers without a source.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ teaser -->
+  <section class="section">
+    <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <h3 style="margin:0;">Questions? Read the FAQ</h3>
+      <a href="faq.html" class="btn btn-outline btn-small">Read FAQ ›</a>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section">
+    <div class="cta-band">
+      <h2>See a sample study plan</h2>
+      <a href="planner.html" class="btn btn-outline">Open Planner</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+</body>
+</html>

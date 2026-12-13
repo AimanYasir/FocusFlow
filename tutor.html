@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ask Tutor — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+ <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html">Study</a></li>
+        <li><a href="tutor.html" class="active">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>AI Study Tutor</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Tutor</p>
+  </div>
+</div>
+
+<main class="container">
+  <section class="section">
+    <div class="tutor-layout">
+
+      <!-- SIDEBAR -->
+      <aside>
+        <div class="sidebar-box">
+          <h4>Your material</h4>
+          <ul>
+            <li>☐ Chemistry L4</li>
+            <li>☐ Calculus notes</li>
+            <li>☐ History PDF</li>
+          </ul>
+        </div>
+        <div class="sidebar-box">
+          <h4>Topics you asked about</h4>
+          <div>
+            <span class="topic-tag">Integration</span>
+            <span class="topic-tag">Krebs cycle</span>
+            <span class="topic-tag">Entropy</span>
+          </div>
+          <p style="font-size:0.8rem;color:var(--burgundy);margin-top:10px;margin-bottom:0;">
+            Weak topics are sent to the Planner
+          </p>
+        </div>
+      </aside>
+
+      <!-- CHAT -->
+      <div>
+        <div class="chat-window" id="chatWindow">
+          <!-- Student message -->
+          <div class="chat-msg student">
+            Explain integration by parts simply
+          </div>
+
+          <!-- Tutor message (scripted) -->
+          <div class="chat-msg tutor">
+            Integration by parts is the product rule in reverse. You split the integral into
+            <em>u</em> and <em>dv</em>, then apply ∫u dv = uv − ∫v du.
+            Pick <em>u</em> as the part that gets simpler when differentiated.
+            <span class="source-tag">Source: Calculus notes, p.7</span>
+            <div class="chat-actions">
+              <a href="study.html" class="btn btn-outline btn-small">Make flashcards</a>
+              <a href="sample-quiz.html" class="btn btn-outline btn-small">Quiz me on this</a>
+            </div>
+          </div>
+
+          <!-- Student follow-up -->
+          <div class="chat-msg student">
+            Can you give one worked example?
+          </div>
+
+          <!-- Tutor follow-up (scripted) -->
+          <div class="chat-msg tutor">
+            Sure. For ∫x·eˣ dx, take u = x (so du = dx) and dv = eˣ dx (so v = eˣ).
+            Then it becomes x·eˣ − ∫eˣ dx = x·eˣ − eˣ + C.
+            <span class="source-tag">Source: Calculus notes, p.7</span>
+          </div>
+        </div>
+
+        <!-- Input row (demo) -->
+        <form class="chat-input-row" onsubmit="sendDemoMessage(event)">
+          <input type="text" id="chatInput" placeholder="Type a question about your material…">
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+
+        <div class="caution-strip">
+          The tutor answers from your own notes and cites them. It can make mistakes: always check the source.
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+<!-- ===== TINY JS (explained in notes) ===== -->
+<script>
+  // Demo-only "send": appends the typed text as a new student bubble.
+  // There is NO server and NO real AI on this static page.
+  function sendDemoMessage(event) {
+    event.preventDefault();                     // stop the form from reloading the page
+
+    var input   = document.getElementById('chatInput');
+    var text    = input.value.trim();
+    if (text === '') return;                    // ignore empty sends
+
+    var chat    = document.getElementById('chatWindow');
+    var bubble  = document.createElement('div');
+    bubble.className = 'chat-msg student';
+    bubble.textContent = text;
+    chat.appendChild(bubble);
+
+    input.value = '';                           // clear the box
+    chat.scrollTop = chat.scrollHeight;         // scroll to newest message
+  }
+</script>
+
+</body>
+</html>

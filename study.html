@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Material — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+ <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html" class="active">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Flashcards &amp; Quizzes</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Study</p>
+  </div>
+</div>
+
+<main class="container">
+  <section class="section">
+    <div class="study-layout">
+
+      <!-- LEFT: upload + study sets -->
+      <div>
+        <div class="upload-box">
+          <p class="muted" style="margin-bottom:16px;">Drop PDF, slides or notes<br>to build a study set</p>
+          <button type="button" class="btn btn-primary">Upload file</button>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>Your study sets</h3>
+          <ul style="list-style:none;margin-top:8px;">
+            <li class="study-sets" style="display:flex;justify-content:space-between;background:var(--soft-cream);border:1px solid var(--sage);border-radius:8px;padding:10px 12px;margin-bottom:8px;font-size:0.9rem;">
+              <span>Chemistry L4</span><span class="muted">38 cards</span>
+            </li>
+            <li style="display:flex;justify-content:space-between;background:var(--soft-cream);border:1px solid var(--sage);border-radius:8px;padding:10px 12px;margin-bottom:8px;font-size:0.9rem;">
+              <span>Calculus notes</span><span class="muted">22 cards</span>
+            </li>
+            <li style="display:flex;justify-content:space-between;background:var(--soft-cream);border:1px solid var(--sage);border-radius:8px;padding:10px 12px;font-size:0.9rem;">
+              <span>History PDF</span><span class="muted">41 cards</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CENTRE: flashcard + schedule -->
+      <div>
+        <div class="card">
+          <h3>Flashcard</h3>
+          <div style="background:var(--sage-mist);border-radius:12px;padding:24px;text-align:center;margin:16px 0;">
+            <p style="font-family:Poppins,sans-serif;font-weight:600;font-size:1.05rem;margin-bottom:12px;">What does the Krebs cycle produce?</p>
+            <span class="muted" style="font-size:0.85rem;">Source: Lecture 4, p.12</span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-small">Again</button>
+            <button type="button" class="btn btn-primary btn-small">Good</button>
+            <button type="button" class="btn btn-outline btn-small">Easy</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3>Spaced-repetition schedule</h3>
+          <div class="schedule">
+            <div class="day today"><span>Today</span><span class="num">12</span></div>
+            <div class="day"><span>+1 day</span><span class="num">9</span></div>
+            <div class="day"><span>+3 days</span><span class="num">6</span></div>
+            <div class="day"><span>+7 days</span><span class="num">4</span></div>
+          </div>
+          <p class="muted" style="font-size:0.85rem;margin-top:12px;margin-bottom:0;">Cards you miss come back sooner.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: quiz preview -->
+      <div class="card">
+        <h3>Quiz</h3>
+        <p class="quiz-question">Q3. Which molecule is oxidised first?</p>
+
+        <!-- Radio-button quiz: no JS needed to show feedback -->
+        <ul class="quiz-options">
+          <li><label><input type="radio" name="q3" id="q3-wrong1"> Glucose</label></li>
+          <li><label><input type="radio" name="q3" id="q3-correct"> Pyruvate</label></li>
+          <li><label><input type="radio" name="q3" id="q3-wrong2"> NADH</label></li>
+          <li><label><input type="radio" name="q3" id="q3-wrong3"> ATP</label></li>
+        </ul>
+
+        <div class="quiz-feedback feedback-correct correct">
+          ✅ Correct — Pyruvate is oxidised first. Source: Lecture 4, p.14
+        </div>
+        <div class="quiz-feedback feedback-wrong wrong">
+          ❌ Not quite — the correct answer is Pyruvate. Source: Lecture 4, p.14
+        </div>
+
+        <p class="muted" style="font-size:0.85rem;margin-top:12px;">
+          <a href="sample-quiz.html" class="btn btn-primary btn-small" style="margin-top:8px;">Take the full sample quiz</a>
+        </p>
+
+        <p style="color:var(--burgundy);font-size:0.85rem;font-style:italic;margin-top:16px;margin-bottom:0;">
+          Results update tomorrow's plan.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+</body>
+</html>

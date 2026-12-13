@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Mode — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+ <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html" class="active">Focus</a></li>
+        <li><a href="study.html">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Focus Mode</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Focus Mode</p>
+  </div>
+</div>
+
+<main class="container">
+  <section class="section">
+    <div class="focus-layout">
+
+      <!-- LEFT: how the lock works -->
+      <div class="card">
+        <h3>How the lock works</h3>
+        <ol class="muted" style="padding-left:20px;font-size:0.95rem;">
+          <li style="margin-bottom:8px;">You pick the subject and session length.</li>
+          <li style="margin-bottom:8px;">The page asks to go fullscreen.</li>
+          <li style="margin-bottom:8px;">Tab switches are logged — not blocked.</li>
+          <li>At the end, your focus score is shown and saved.</li>
+        </ol>
+      </div>
+
+      <!-- CENTRE: lock-screen mock-up -->
+      <div class="lock-screen">
+        <h3>Focus session</h3>
+        <div class="subject">Organic Chemistry — Mechanisms</div>
+        <div class="timer-circle">42:15</div>
+        <button type="button" class="btn">Tab switches: 0</button>
+        <button type="button" class="btn">End session</button>
+        <p style="font-size:0.8rem;margin-top:16px;color:rgba(251,248,239,0.75);">Fullscreen lock screen</p>
+      </div>
+
+      <!-- RIGHT: accountability log -->
+      <div>
+        <div class="card">
+          <h3>Accountability log</h3>
+          <ul class="log-list">
+            <li>10:42 · Tab switch</li>
+            <li>10:42 · Back in 8 s</li>
+            <li>11:05 · Session end</li>
+            <li>Focus score <strong>91%</strong></li>
+          </ul>
+        </div>
+
+        <div class="honest-box">
+          <h4>Honest by design</h4>
+          <p style="font-size:0.9rem;margin:0;">
+            FocusFlow records what happened. It does not lock your phone or shame you —
+            you keep the choice, and the log helps you make a better one tomorrow.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA row -->
+    <div class="card" style="margin-top:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+      <span class="muted">Allow fullscreen when asked, then start your session.</span>
+      <a href="planner.html" class="btn btn-primary">Start a session</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+</body>
+</html>

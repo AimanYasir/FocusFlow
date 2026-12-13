@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planner — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+  <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html" class="active">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Planner</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Planner</p>
+  </div>
+</div>
+
+<main class="container">
+
+  <section class="section">
+    <div class="planner-layout">
+
+      <!-- LEFT: exam set-up form -->
+      <div class="card">
+        <h3>Your exams</h3>
+        <form onsubmit="return false;">
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" value="Organic Chemistry" placeholder="e.g. Organic Chemistry">
+          </div>
+          <div class="form-field">
+            <label for="examdate">Exam date</label>
+            <input type="date" id="examdate" value="2025-06-20">
+          </div>
+          <div class="form-field">
+            <label for="confidence">Confidence (1–5)</label>
+            <input type="number" id="confidence" min="1" max="5" value="3">
+          </div>
+          <div class="form-field">
+            <label for="hours">Hours per day</label>
+            <input type="number" id="hours" min="1" max="12" value="3">
+          </div>
+          <button type="button" class="btn btn-primary" style="width:100%;">Generate my plan</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: weekly grid -->
+      <div class="card">
+        <h3>This week's adaptive plan</h3>
+
+        <div class="week-grid" style="margin-top:16px;">
+          <div class="day-head">Mon</div>
+          <div class="day-head">Tue</div>
+          <div class="day-head">Wed</div>
+          <div class="day-head">Thu</div>
+          <div class="day-head">Fri</div>
+          <div class="day-head">Sat</div>
+          <div class="day-head">Sun</div>
+
+          <div class="day-block">
+            <strong>Integration</strong>
+            <div class="weak-tag">Weak topic</div>
+          </div>
+          <div class="day-block">Mechanisms</div>
+          <div class="day-block weak">
+            <strong>Integration</strong>
+            <div class="weak-tag">Weak topic</div>
+          </div>
+          <div class="day-block">Thermodynamics</div>
+          <div class="day-block">Cell biology</div>
+          <div class="day-block">Review</div>
+          <div class="day-block weak">
+            <strong>Mechanisms</strong>
+            <div class="weak-tag">Weak topic</div>
+          </div>
+        </div>
+
+        <p class="muted" style="font-size:0.85rem;margin-top:16px;">
+          <span style="display:inline-block;width:12px;height:12px;background:#f3e3e6;border:1px solid var(--burgundy);border-radius:3px;vertical-align:middle;margin-right:6px;"></span>
+          Weak topic (re-prioritised) &nbsp;
+          <span style="display:inline-block;width:12px;height:12px;background:var(--soft-cream);border:1px solid var(--sage);border-radius:3px;vertical-align:middle;margin-right:6px;"></span>
+          Planned session
+        </p>
+      </div>
+    </div>
+
+    <!-- Why this plan strip -->
+    <div class="why-strip">
+      <strong style="font-family:Poppins,sans-serif;">Why this plan?</strong>
+      <span class="why-pill">Integration 62%</span>
+      <span class="why-pill">Organic mechanisms 55%</span>
+      <span class="why-pill">Exam in 9 days</span>
+      <span class="muted" style="font-size:0.9rem;">Explained in plain words</span>
+    </div>
+
+    <p style="margin-top:24px;">
+      <a href="study.html" class="btn btn-outline btn-small">See a worked sample plan ›</a>
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+</body>
+</html>

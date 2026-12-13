@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+<img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Contact</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › Contact</p>
+  </div>
+</div>
+
+<main class="container">
+  <section class="section" style="max-width:720px;">
+
+    <div class="card" style="margin-bottom:24px;">
+      <h3>Get in touch</h3>
+      <p class="muted">
+        Questions about FocusFlow? Send us a message and we'll reply within a couple of days.
+      </p>
+      <p><strong>Email:</strong> hello@focusflow.example</p>
+      <p><strong>FAQ:</strong> <a href="faq.html">Read the FAQ first</a> — most answers are there.</p>
+    </div>
+
+    <!-- Demo form (no server, no email) -->
+    <div class="card">
+      <h3>Send a message</h3>
+      <form class="contact-form" onsubmit="showDemoMessage(event)">
+        <div class="form-field">
+          <label for="c-name">Your name</label>
+          <input type="text" id="c-name" required>
+        </div>
+        <div class="form-field">
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" required>
+        </div>
+        <div class="form-field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+
+        <div class="form-success" id="formSuccess">
+          ✓ Message sent (demo only — no email was actually sent).
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+<!-- ===== TINY JS (explained in notes) ===== -->
+<script>
+  // Shows the green "Message sent (demo)" box without reloading.
+  // Nothing is emailed anywhere — this is a static demo.
+  function showDemoMessage(event) {
+    event.preventDefault();                                // stop real submission
+    document.getElementById('formSuccess').classList.add('show');
+  }
+</script>
+
+</body>
+</html>

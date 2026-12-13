@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Quiz — FocusFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+ <img src="logo.svg" alt="FocusFlow logo" width="140" height="28">
+</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-label">☰</label>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="focus.html">Focus</a></li>
+        <li><a href="study.html" class="active">Study</a></li>
+        <li><a href="tutor.html">Tutor</a></li>
+        <li><a href="progress.html">Progress</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="planner.html" class="btn-start">Start free</a>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="container">
+    <h1>Sample Quiz</h1>
+    <p class="breadcrumb"><a href="index.html">Home</a> › <a href="study.html">Study</a> › Sample Quiz</p>
+  </div>
+</div>
+
+<main class="container">
+  <section class="section" style="max-width:720px;">
+
+    <!-- Question 1 -->
+    <div class="card" style="margin-bottom:24px;">
+      <p class="quiz-question">Q1. Which molecule is oxidised first in cellular respiration?</p>
+      <ul class="quiz-options">
+        <li><label><input type="radio" name="q1" id="q1-wrong1"> Glucose</label></li>
+        <li><label><input type="radio" name="q1" id="q1-correct"> Pyruvate</label></li>
+        <li><label><input type="radio" name="q1" id="q1-wrong2"> NADH</label></li>
+        <li><label><input type="radio" name="q1" id="q1-wrong3"> ATP</label></li>
+      </ul>
+      <div class="quiz-feedback correct">
+        ✅ Correct — Pyruvate is oxidised first. <em>Source: Lecture 4, p.14</em>
+      </div>
+      <div class="quiz-feedback wrong">
+        ❌ Not quite — the correct answer is Pyruvate. <em>Source: Lecture 4, p.14</em>
+      </div>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="card" style="margin-bottom:24px;">
+      <p class="quiz-question">Q2. What does the Krebs cycle produce?</p>
+      <ul class="quiz-options">
+        <li><label><input type="radio" name="q2" id="q2-correct"> NADH, FADH₂ and ATP</label></li>
+        <li><label><input type="radio" name="q2" id="q2-wrong1"> Only ATP</label></li>
+        <li><label><input type="radio" name="q2" id="q2-wrong2"> Glucose</label></li>
+      </ul>
+      <div class="quiz-feedback correct">
+        ✅ Correct — NADH, FADH₂ and ATP are produced. <em>Source: Lecture 4, p.12</em>
+      </div>
+      <div class="quiz-feedback wrong">
+        ❌ Not quite — the Krebs cycle produces NADH, FADH₂ and ATP. <em>Source: Lecture 4, p.12</em>
+      </div>
+    </div>
+
+    <!-- Reset button (tiny JS) -->
+    <button type="button" class="btn btn-outline" onclick="resetQuiz()">Try again</button>
+
+    <p style="margin-top:16px;">
+      <a href="study.html" class="muted">← Back to Study Material</a>
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>FocusFlow — a commitment-and-accountability tool.</span>
+    <span>
+      <a href="planner.html">Planner</a> ·
+      <a href="focus.html">Focus</a> ·
+      <a href="study.html">Study</a> ·
+      <a href="tutor.html">Tutor</a> ·
+      <a href="progress.html">Progress</a> ·
+      <a href="contact.html">Contact</a> ·
+      <a href="faq.html">FAQ</a>
+    </span>
+    <span>© FocusFlow</span>
+  </div>
+</footer>
+
+<!-- ===== TINY JS (explained in notes) ===== -->
+<script>
+  // Unchecks every radio button inside the quiz, so the
+  // user can attempt the questions again.
+  function resetQuiz() {
+    var all = document.querySelectorAll('input[type="radio"]');
+    for (var i = 0; i < all.length; i++) {
+      all[i].checked = false;
+    }
+  }
+</script>
+
+</body>
+</html>
